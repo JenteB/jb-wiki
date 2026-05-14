@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Details</title>
+    <style>
+        body { background-color: #121212; color: white; font-family: sans-serif; padding: 50px; line-height: 1.6; }
+        .back-link { color: #3498db; text-decoration: none; display: inline-block; margin-bottom: 30px; font-weight: bold; }
+        .back-link:hover { text-decoration: underline; }
+        
+        h1 { color: #3498db; border-bottom: 2px solid #333; padding-bottom: 15px; }
+
+        /* Dropdown Style */
+        details { background: #1e1e1e; margin-bottom: 15px; border-radius: 10px; border: 1px solid #333; transition: 0.3s; }
+        details[open] { border-color: #3498db; }
+        
+        summary { padding: 20px; cursor: pointer; font-weight: bold; font-size: 1.2rem; outline: none; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+        summary::-webkit-details-marker { display: none; } /* Verberg standaard pijltje in Chrome/Safari */
+        
+        summary::after { content: "▼"; font-size: 0.8rem; color: #3498db; transition: 0.3s; }
+        details[open] summary::after { content: "▲"; }
+
+        .content { padding: 20px; background: #181818; border-top: 1px solid #333; border-radius: 0 0 10px 10px; }
+
+        /* Document Links */
+        .doc-link { display: block; color: #e0e0e0; padding: 12px; text-decoration: none; border-bottom: 1px solid #2a2a2a; border-radius: 5px; }
+        .doc-link:hover { background: #252525; color: #3498db; padding-left: 20px; transition: 0.2s; }
+        .no-docs { color: #666; font-style: italic; padding: 10px; }
+    </style>
+</head>
+<body>
+
+    <a href="fase1.html" class="back-link">← Back to Phase 1</a>
+
+    <!-- Pas de naam van het vak hier aan -->
+    <h1>Computer Systems</h1>
+
+    <!-- Sectie 1: Samenvattingen -->
+    <details>
+        <summary>Summaries</summary>
+        <div class="content">
+            <!-- Als je nog geen links hebt, laat je dit staan of zet je er niets in -->
+            <p class="no-docs">No summaries uploaded yet.</p>
+            
+            <!-- Voorbeeld van hoe je een link toevoegt: -->
+            <!-- <a href="storage/vak/bestand.pdf" class="doc-link" target="_blank">📄 Samenvatting Hoofdstuk 1</a> -->
+        </div>
+    </details>
+
+    <!-- Sectie 2: Oude Examens -->
+    <details>
+        <summary>Old Exams</summary>
+        <div class="content">
+            <p class="no-docs">No old exams uploaded yet.</p>
+        </div>
+    </details>
+
+</body>
+</html>

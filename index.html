@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExamenWiki | Home</title>
+    <style>
+        body { background-color: #121212; color: #e0e0e0; font-family: 'Segoe UI', sans-serif; margin: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; }
+        h1 { color: #3498db; font-size: 3rem; margin-bottom: 10px; }
+        p { max-width: 600px; line-height: 1.6; font-size: 1.1rem; color: #bbbbbb; }
+        .phase-container { display: flex; gap: 20px; margin-top: 40px; }
+        .phase-card { background: #1e1e1e; border: 2px solid #333; border-radius: 15px; padding: 30px 50px; text-decoration: none; color: white; font-weight: bold; font-size: 1.5rem; transition: 0.3s; }
+        .phase-card:hover { border-color: #3498db; transform: translateY(-5px); background: #252525; }
+	.status-notice {
+    background: rgba(231, 76, 60, 0.1); /* Lichtrode gloed */
+    border: 1px solid #e74c3c;
+    color: #e74c3c;
+    padding: 15px 25px;
+    border-radius: 10px;
+    margin: 30px 0;
+    max-width: 600px;
+    font-size: 0.95rem;
+}
+
+.status-notice strong {
+    text-transform: uppercase;
+    margin-right: 10px;
+}
+    </style>
+</head>
+<body>
+    <h1>Welcome to ExamenWiki</h1>
+    <p>
+        This platform provides students with efficient access to summaries, past exams, and study materials. Select your current phase below to browse the available courses and documents.
+
+Want to contribute? If you have summaries or past exams you’d like to share, feel free to send them to jente.bauwens@student.ucll.be.
+    </p>
+	<!-- Status Notice -->
+<div class="status-notice">
+    <strong>Notice:</strong> We are currently building our database, so some materials may not be available yet. We are working hard to upload everything soon! At the moment, Phase 1 (Semester 2) is fully accessible. Thank you for your patience and understanding.
+</div>
+
+    <div class="phase-container">
+        <a href="fase1.html" class="phase-card">Phase 1</a>
+        <a href="fase2.html" class="phase-card">Phase 2</a>
+        <a href="fase3.html" class="phase-card">Phase 3</a>
+    </div>
+</body>
+</html>
